@@ -20,6 +20,8 @@ If you wish to add AI b-roll automatically with api, here is one https://docs.va
 
 - [MuAPI video playground](https://muapi.ai/playground) — Generate the image and video assets used in automated B-roll workflows.
 - [MuAPI video-generation docs](https://muapi.ai/docs/video-generation) — API patterns for creating clips from prompts and source media.
+- [awesome-vibecoded-saas](https://github.com/Anil-matcha/awesome-vibecoded-saas) — broader catalog of open-source SaaS alternatives featuring this B-roll workflow.
+- [Muapi open-source alternatives](https://muapi.ai/open-source/alternative) — compare the B-roll workflow with the paid video tools it targets.
 - [AI-Youtube-Shorts-Generator](https://github.com/SamurAIGPT/AI-Youtube-Shorts-Generator) — Auto-generate viral YouTube Shorts — use B-roll to enhance them
 - [Text-To-Video-AI](https://github.com/SamurAIGPT/Text-To-Video-AI) — Generate full videos from text to accompany your B-roll
 
